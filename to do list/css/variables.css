@@ -1,0 +1,14 @@
+:root {
+    --bg: #0f172a;
+    --card: rgba(255,255,255,.08);
+    --text: #ffffff;
+    --primary: #6366f1;
+    --danger: #ef4444;
+    --radius: 16px;
+}
+
+.light {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #111827;
+}
